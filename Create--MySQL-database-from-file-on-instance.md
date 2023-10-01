@@ -16,6 +16,7 @@ mysql> exit
 ```
 Enter the root password.
 
+
 4. Create database:
 ```
 mysql> CREATE DATABASE cook_book;
