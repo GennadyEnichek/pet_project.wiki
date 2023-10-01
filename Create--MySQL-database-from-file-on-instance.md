@@ -1,3 +1,4 @@
+### To create database server on instance follow the steps:
 1. Install MySQL server:
 ```
 sudo apt update
@@ -27,5 +28,19 @@ mysql> show databases;
 ```
 5. Create database from file:
 ```
-mysql -u DatabaseUser -p DatabaseName < BackupDatabase.sql
+mysql -u root -p cook_book < /home/ubuntu/pet_project/db/cook_book_db.sql
+```
+Enter the password.
+Check results could in this way:
+```
+mysql -u root -p
+mysql> show databases;
+mysql> use cook_book;
+mysql> show tables;
+
+```
+
+### Additionaly. To export database to file:
+```
+mysqldump -u DatabaseUser -p DatabaseName > BackupDatabase.sql
 ```
