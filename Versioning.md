@@ -1,0 +1,4 @@
+ - Python 3.10.12
+ - Flask 2.3.3
+ - Werkzeug 2.3.7
+ - mysql  Ver 8.0.34-0ubuntu0.22.04.1 for Linux on x86_64 ((Ubuntu))
